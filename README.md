@@ -25,7 +25,10 @@
 
 ---
 
-## 🚀 About Me
+<details>
+<summary>🚀 About Me</summary>
+
+<br>
 
 I'm a **Computer Engineering student at ESPRIT** with a strong passion for **Web Development** and **DevOps**. I specialize in building scalable applications, designing clean architectures, and automating deployment pipelines. My journey combines full-stack development expertise with modern DevOps practices to deliver robust, production-ready solutions.
 
@@ -43,9 +46,14 @@ I'm a **Computer Engineering student at ESPRIT** with a strong passion for **Web
 - 🐳 Deepening my knowledge in Docker, Kubernetes, and cloud infrastructure
 - 📊 Exploring data-driven development with predictive analytics
 
+</details>
+
 ---
 
-## 💻 Technical Skills
+<details>
+<summary>💻 Technical Skills</summary>
+
+<br>
 
 ### Programming Languages
 ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
@@ -69,6 +77,7 @@ I'm a **Computer Engineering student at ESPRIT** with a strong passion for **Web
 ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB)
 ![Spring Boot](https://img.shields.io/badge/spring%20boot-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white)
 ![Symfony](https://img.shields.io/badge/symfony-%23000000.svg?style=for-the-badge&logo=symfony&logoColor=white)
+![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white)
 ![GraphQL](https://img.shields.io/badge/-GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white)
 ![Apollo GraphQL](https://img.shields.io/badge/-ApolloGraphQL-311C87?style=for-the-badge&logo=apollo-graphql)
 
@@ -94,9 +103,14 @@ I'm a **Computer Engineering student at ESPRIT** with a strong passion for **Web
 ![Adobe After Effects](https://img.shields.io/badge/Adobe%20After%20Effects-9999FF.svg?style=for-the-badge&logo=Adobe%20After%20Effects&logoColor=white)
 ![Adobe Premiere Pro](https://img.shields.io/badge/Adobe%20Premiere%20Pro-9999FF.svg?style=for-the-badge&logo=Adobe%20Premiere%20Pro&logoColor=white)
 
+</details>
+
 ---
 
-## 📊 GitHub Statistics
+<details>
+<summary>📊 GitHub Statistics</summary>
+
+<br>
 
 <div align="center">
 
@@ -124,9 +138,14 @@ I'm a **Computer Engineering student at ESPRIT** with a strong passion for **Web
 
 </div>
 
+</details>
+
 ---
 
-## 📫 Let's Connect!
+<details>
+<summary>📫 Let's Connect!</summary>
+
+<br>
 
 I'm always excited to collaborate on innovative projects, discuss tech, or explore new opportunities!
 
@@ -137,6 +156,8 @@ I'm always excited to collaborate on innovative projects, discuss tech, or explo
 - 📍 **Location:** Tunisia
 
 **🚀 Open to internship opportunities in Full-Stack Development & DevOps!**
+
+</details>
 
 ---
 
