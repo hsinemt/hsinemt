@@ -13,11 +13,15 @@
 
 ---
 
-## 📑 Table of Contents
+<details>
+<summary>📑 Table of Contents</summary>
+
 - [About Me](#-about-me)
 - [Technical Skills](#-technical-skills)
 - [GitHub Statistics](#-github-statistics)
 - [Let's Connect](#-lets-connect)
+
+</details>
 
 ---
 
