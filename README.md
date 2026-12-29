@@ -133,12 +133,14 @@ More projects on [hsine.dev](https://hsine.dev).
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=hsinemt&show_icons=true&hide_border=true&theme=tokyonight" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hsinemt&layout=compact&hide_border=true&theme=tokyonight" alt="Top languages" />
+<img src="https://raw.githubusercontent.com/hsinemt/hsinemt/output/stats.svg" height="280" alt="GitHub stats" />
+<img src="https://raw.githubusercontent.com/hsinemt/hsinemt/output/languages.svg" height="280" alt="Top languages" />
 
-<img src="https://streak-stats.demolab.com?user=hsinemt&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+<img src="https://streak-stats.demolab.com?user=hsinemt&theme=tokyonight&hide_border=true&background=0f0c29&ring=00f5d4&fire=00f5d4&currStreakLabel=00f5d4" alt="GitHub streak" />
 
 <img src="https://raw.githubusercontent.com/hsinemt/hsinemt/output/github-snake-dark.svg" alt="Contribution snake" />
+
+<sub>Stats are generated daily by a GitHub Action and count public activity only.</sub>
 
 </div>
 
